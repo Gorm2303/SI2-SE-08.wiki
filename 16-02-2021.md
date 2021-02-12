@@ -7,7 +7,7 @@
 ### Problemer/spørgsmål: 
 
 
-### Opnået siden sidst: 
+### Opnået: 
 
 
 ### Forberedelse til næste gang: 
