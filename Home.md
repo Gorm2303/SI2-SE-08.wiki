@@ -4,6 +4,7 @@ De resterende sider på vores wiki er gruppens logbog, som har følgende layout:
 
 ### Navnet på logbogen: 
 "logbognummer, dag, måned, år."
+
 ### Målsætning: 
 Her skrives målsætningen for arbejdsdagen.
 
